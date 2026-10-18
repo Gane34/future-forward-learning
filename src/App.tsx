@@ -26,6 +26,7 @@ import AdminProfile from './pages/AdminProfile';
 import { useState } from 'react';
 import Preloader from './components/Preloader';
 import ChatBot from './components/ChatBot';
+import WhatsAppFloat from './components/WhatsAppFloat';
 
 const queryClient = new QueryClient();
 
@@ -68,6 +69,7 @@ const App = () => {
               <Route path="/courses" element={<Courses />} />
               <Route path="*" element={<NotFound />} />
             </Routes>
+            <WhatsAppFloat />
             <ChatBot />
           </BrowserRouter>
         )}

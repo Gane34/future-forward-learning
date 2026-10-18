@@ -37,14 +37,14 @@ const Footer = () => {
             </div>
 
             <p className="text-sm text-white/40 leading-relaxed font-light max-w-xs">
-              Future-ready AI, Robotics & Coding education for children aged 9–13.
+              Future-ready AI, Robotics & Coding education for children aged 8–16.
               Built by educators and scientists who believe every child deserves the tools to thrive.
             </p>
 
             <div className="space-y-2.5">
               <div className="flex items-center gap-2.5 text-sm text-white/35">
                 <MapPin className="w-3.5 h-3.5 text-white/25 shrink-0" />
-                <span className="font-light">Khammam, Telangana, India</span>
+                <span className="font-light">Hyderabad · Narsaraopet · Khammam, Telangana</span>
               </div>
               <div className="flex items-center gap-2.5 text-sm text-white/35">
                 <Mail className="w-3.5 h-3.5 text-white/25 shrink-0" />

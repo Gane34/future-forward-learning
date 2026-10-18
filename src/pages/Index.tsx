@@ -23,7 +23,7 @@ const Index = () => {
         "@id": "https://mmkaisolutions.com/#organization",
         "name": "MVR AI Robotics Academy",
         "alternateName": ["MMK AI Solutions", "MVR AI & Robotics Academy"],
-        "description": "Future-ready AI, robotics, and coding education for school children aged 9–13 in Khammam, Telangana, India.",
+        "description": "Future-ready AI, robotics, and coding education for school children aged 8–16 in Hyderabad, Narsaraopet, Khammam, Telangana, India.",
         "url": "https://mmkaisolutions.com",
         "logo": "https://mmkaisolutions.com/favicon.png",
         "image": "https://mmkaisolutions.com/og-image.jpg",
@@ -47,7 +47,7 @@ const Index = () => {
           "latitude": "17.1767",
           "longitude": "80.3649"
         },
-        "areaServed": ["Khammam", "Telangana", "Andhra Pradesh", "India"],
+        "areaServed": ["Hyderabad", "Narsaraopet", "Khammam", "Telangana", "Andhra Pradesh", "India"],
         "hasOfferCatalog": {
           "@type": "OfferCatalog",
           "name": "AI & Robotics Programs",
@@ -86,12 +86,12 @@ const Index = () => {
           {
             "@type": "Question",
             "name": "What age group does MVR AI & Robotics Academy teach?",
-            "acceptedAnswer": { "@type": "Answer", "text": "MVR AI & Robotics Academy teaches children aged 9 to 13 years. Programs range from Level 0 Foundation to advanced Robotics and AI Innovation." }
+            "acceptedAnswer": { "@type": "Answer", "text": "MVR AI & Robotics Academy teaches children aged 8 to 16 years. Programs range from AI Little Champions (age 6–10) to Level 0 Robotics and Computer Future Skills." }
           },
           {
             "@type": "Question",
             "name": "Where is MVR AI & Robotics Academy located?",
-            "acceptedAnswer": { "@type": "Answer", "text": "MVR AI & Robotics Academy is located in Wyra, Khammam, Telangana – 507165, India. Contact: +91 9502952770." }
+            "acceptedAnswer": { "@type": "Answer", "text": "MVR AI & Robotics Academy operates in Hyderabad, Narsaraopet (Andhra Pradesh), and Wyra, Khammam (Telangana). Contact: +91 9502952770." }
           },
           {
             "@type": "Question",
@@ -102,6 +102,11 @@ const Index = () => {
             "@type": "Question",
             "name": "Who founded MVR AI & Robotics Academy?",
             "acceptedAnswer": { "@type": "Answer", "text": "MVR AI & Robotics Academy was founded by Dr. Muggu Murali Krishna (PhD), a researcher and educator dedicated to bringing AI and robotics education to children in rural India." }
+          },
+          {
+            "@type": "Question",
+            "name": "Does MVR AI & Robotics Academy have classes in Hyderabad?",
+            "acceptedAnswer": { "@type": "Answer", "text": "Yes. MVR AI & Robotics Academy serves students in Hyderabad, Narsaraopet, and Telangana. We offer both in-person and online AI, Robotics, and Coding classes for children aged 8–16. Contact us at +91 9502952770 for batch details." }
           },
           {
             "@type": "Question",
@@ -124,9 +129,9 @@ const Index = () => {
   return (
     <div className="min-h-screen bg-background text-foreground font-sans selection:bg-secondary/30">
       <SEO
-        title="MVR AI & Robotics Academy — AI, Robotics & Coding for Children | Khammam, Telangana"
-        description="MVR AI Robotics Academy offers AI, Robotics, and Coding programs for school children aged 9–13 in Khammam, Telangana. Project-based learning led by Dr. Murali Krishna (PhD). Enroll today!"
-        keywords="AI academy Khammam, robotics for kids Telangana, coding classes children India, STEM education Khammam, AI education school students, MVR AI & Robotics Academy, MMK AI Solutions, Dr Murali Krishna, junior AI internship, artificial intelligence robotics Telangana"
+        title="MVR AI & Robotics Academy — AI, Robotics & Coding for Children | Hyderabad, Telangana"
+        description="MVR AI Robotics Academy offers AI, Robotics, and Coding programs for school children aged 8–16 in Hyderabad, Narsaraopet & Telangana. Hands-on learning led by Dr. Murali Krishna (PhD). Book a Free Demo!"
+        keywords="AI academy Hyderabad, robotics classes kids Hyderabad, coding classes children Hyderabad, AI robotics academy Hyderabad, STEM education Hyderabad, AI courses Narsaraopet, robotics kids Telangana, MVR AI Robotics Academy, MMK AI Solutions, Dr Murali Krishna, AI coding classes near me Hyderabad, kids robotics Hyderabad"
         ogUrl="https://mmkaisolutions.com/"
         canonicalUrl="https://mmkaisolutions.com/"
         structuredData={structuredData}

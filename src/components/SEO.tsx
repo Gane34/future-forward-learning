@@ -15,9 +15,9 @@ interface SEOProps {
 }
 
 const SEO = ({
-    title = "MVR AI & Robotics Academy — AI & Robotics Education for Children",
-    description = "Future-ready AI, robotics, and coding education for children aged 9–13. Project-based learning that builds confidence, creativity, and logical thinking.",
-    keywords = "AI education, robotics for kids, coding for children, STEM education, project-based learning, artificial intelligence courses, robotics classes, programming for kids",
+    title = "MVR AI & Robotics Academy — AI & Robotics Education for Children | Hyderabad, Telangana",
+    description = "Future-ready AI, robotics, and coding education for children aged 8–16 in Hyderabad, Narsaraopet & Telangana. Project-based learning that builds confidence, creativity, and logical thinking.",
+    keywords = "AI education Hyderabad, robotics for kids Hyderabad, coding classes Hyderabad, AI academy Hyderabad, robotics classes children Hyderabad, STEM education Hyderabad, AI courses kids Telangana, coding for children, project-based learning, artificial intelligence robotics",
     ogImage = "/og-image.jpg",
     ogImageAlt = "MVR AI & Robotics Academy – AI & Robotics Education for Children",
     ogUrl = "https://mmkaisolutions.com",
