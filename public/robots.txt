@@ -3,9 +3,10 @@ User-agent: *
 Allow: /
 Disallow: /admin/
 Disallow: /admin
+Disallow: /prerendered/
 
 # Sitemap
-Sitemap: https://mmkaisolutions.com/sitemap.xml
+Sitemap: https://mvrairoboticsacademy.com/sitemap.xml
 
 # Specific crawlers
 User-agent: Googlebot

@@ -137,8 +137,8 @@ const GraduateInternship = () => {
         title="Prototype Internship program – Entrepreneurship & Innovation | MMK AI Solutions Khammam"
         description="Apply for the free Graduate Internship in Entrepreneurship and Innovation at MMK AI Solutions, Khammam. Mentored by Dr. Murali Krishna (PhD). Build your startup idea, learn AI in business, and earn a certificate."
         keywords="free graduate internship Khammam, entrepreneurship internship Telangana, innovation internship India, MMK AI Solutions internship, Dr Murali Krishna, startup internship Khammam"
-        ogUrl="https://mmkaisolutions.com/graduate-internship"
-        canonicalUrl="https://mmkaisolutions.com/graduate-internship"
+        ogUrl="https://mvrairoboticsacademy.com/graduate-internship"
+        canonicalUrl="https://mvrairoboticsacademy.com/graduate-internship"
         structuredData={{
           "@context": "https://schema.org",
           "@type": "Course",
@@ -146,7 +146,7 @@ const GraduateInternship = () => {
           "description": "Free internship for graduates covering entrepreneurship, innovation, AI in business, and digital ventures. Mentored by Dr. Muggu Murali Krishna (PhD).",
           "provider": { "@type": "Organization", "name": "MMK AI Solutions", "url": "https://mmkaisolutions.com" },
           "instructor": { "@type": "Person", "name": "Dr. Muggu Murali Krishna", "honorificSuffix": "PhD" },
-          "url": "https://mmkaisolutions.com/graduate-internship",
+          "url": "https://mvrairoboticsacademy.com/graduate-internship",
           "isAccessibleForFree": true,
         }}
       />

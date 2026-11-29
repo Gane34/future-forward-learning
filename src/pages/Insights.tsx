@@ -108,8 +108,8 @@ const InsightsPage = () => {
           title={selectedPost.seoTitle || selectedPost.title}
           description={selectedPost.seoDescription || selectedPost.excerpt}
           ogType="article"
-          ogUrl={`https://mmkaisolutions.com/insights/${selectedPost.slug}`}
-          canonicalUrl={`https://mmkaisolutions.com/insights/${selectedPost.slug}`}
+          ogUrl={`https://mvrairoboticsacademy.com/insights/${selectedPost.slug}`}
+          canonicalUrl={`https://mvrairoboticsacademy.com/insights/${selectedPost.slug}`}
           structuredData={{
             '@context': 'https://schema.org',
             '@type': 'Article',
@@ -219,7 +219,7 @@ const InsightsPage = () => {
 
   return (
     <div className="min-h-screen bg-background px-6 py-24 text-white">
-      <SEO title="Insights" description="Research-driven insights and stories from the MVR AI & Robotics Academy team." ogUrl="https://mmkaisolutions.com/insights" canonicalUrl="https://mmkaisolutions.com/insights" />
+      <SEO title="Insights" description="Research-driven insights and stories from the MVR AI & Robotics Academy team." ogUrl="https://mvrairoboticsacademy.com/insights" canonicalUrl="https://mvrairoboticsacademy.com/insights" />
       <div className="mx-auto max-w-7xl space-y-8">
         <motion.section initial={{ opacity: 0, y: 18 }} animate={{ opacity: 1, y: 0 }} className="overflow-hidden rounded-[36px] border border-white/10 bg-gradient-to-br from-white/10 to-transparent p-8 lg:p-10">
           <div className="grid gap-8 lg:grid-cols-[1.05fr_0.95fr]">

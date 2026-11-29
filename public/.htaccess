@@ -2,13 +2,18 @@
   RewriteEngine On
   RewriteBase /
 
+  # Public pages prerendered at build time (scripts/prerender.mjs).
+  # Checked first so /projects is not captured by the public/projects image folder.
+  RewriteCond %{DOCUMENT_ROOT}/prerendered/$1.html -f
+  RewriteRule ^([a-z-]+)/?$ /prerendered/$1.html [L]
+
   # Serve existing files and directories directly
   RewriteCond %{REQUEST_FILENAME} -f [OR]
   RewriteCond %{REQUEST_FILENAME} -d
   RewriteRule ^ - [L]
 
-  # Route all other requests to index.html for SPA support
-  RewriteRule . /index.html [L]
+  # Everything else gets the empty app shell for client-side routing
+  RewriteRule . /200.html [L]
 </IfModule>
 
 <IfModule mod_headers.c>

@@ -1,1 +1,11 @@
-/* /index.html 200
+/courses               /prerendered/courses.html               200
+/founder               /prerendered/founder.html               200
+/projects              /prerendered/projects.html              200
+/get-started           /prerendered/get-started.html           200
+/admission             /prerendered/admission.html             200
+/internship            /prerendered/internship.html            200
+/prototype-internship  /prerendered/prototype-internship.html  200
+/graduate-internship   /prerendered/graduate-internship.html   200
+/contact               /prerendered/contact.html               200
+/insights              /prerendered/insights.html              200
+/*                     /200.html                               200

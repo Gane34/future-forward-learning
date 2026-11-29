@@ -64,20 +64,20 @@ const Contact = () => {
             "@type": "ContactPage",
             "name": "Contact MVR AI & Robotics Academy – MMK AI Solutions",
             "description": "Contact MVR AI Robotics Academy for AI, Robotics, and Coding program inquiries in Khammam, Telangana.",
-            "url": "https://mmkaisolutions.com/contact",
+            "url": "https://mvrairoboticsacademy.com/contact",
             "breadcrumb": {
               "@type": "BreadcrumbList",
               "itemListElement": [
-                { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://mmkaisolutions.com/" },
-                { "@type": "ListItem", "position": 2, "name": "Contact", "item": "https://mmkaisolutions.com/contact" }
+                { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://mvrairoboticsacademy.com/" },
+                { "@type": "ListItem", "position": 2, "name": "Contact", "item": "https://mvrairoboticsacademy.com/contact" }
               ]
             }
           },
           {
             "@type": "LocalBusiness",
             "name": "MVR AI Robotics Academy – MMK AI Solutions",
-            "image": "https://mmkaisolutions.com/og-image.jpg",
-            "url": "https://mmkaisolutions.com",
+            "image": "https://mvrairoboticsacademy.com/og-image.jpg",
+            "url": "https://mvrairoboticsacademy.com",
             "telephone": "+91-9502952770",
             "email": "muggu@mmkaisolutions.com",
             "address": {
@@ -107,8 +107,8 @@ const Contact = () => {
                 title="Contact MVR AI & Robotics Academy | +91 9502952770 | Khammam, Telangana"
                 description="Contact MVR AI Robotics Academy for AI, Robotics & Coding program inquiries. Call +91 9502952770 or email muggu@mmkaisolutions.com. Located in Wyra, Khammam, Telangana – 507165."
                 keywords="contact MVR AI & Robotics Academy, MMK AI Solutions contact, AI academy Khammam phone, robotics classes Telangana inquiry, Dr Murali Krishna contact, MVR academy address Wyra, AI education Khammam"
-                ogUrl="https://mmkaisolutions.com/contact"
-                canonicalUrl="https://mmkaisolutions.com/contact"
+                ogUrl="https://mvrairoboticsacademy.com/contact"
+                canonicalUrl="https://mvrairoboticsacademy.com/contact"
                 structuredData={structuredData}
             />
             <Navbar />

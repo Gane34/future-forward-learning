@@ -167,13 +167,13 @@ const Courses = () => {
         title="Courses & Levels – MVR AI & Robotics Academy | Khammam, Telangana"
         description="Explore all 4 learning books — Little AI Champions, AI Champion Pro, Smart AI Creator, Digital AI Champion — plus Robotics Level 0 & 1 at MVR AI & Robotics Academy."
         keywords="AI courses Khammam, robotics kids Telangana, Little AI Champions, AI Champion Pro, Smart AI Creator, Digital AI Champion, MVR AI Robotics Academy"
-        ogUrl="https://mmkaisolutions.com/courses"
-        canonicalUrl="https://mmkaisolutions.com/courses"
+        ogUrl="https://mvrairoboticsacademy.com/courses"
+        canonicalUrl="https://mvrairoboticsacademy.com/courses"
         structuredData={{
           "@context": "https://schema.org",
           "@type": "WebPage",
           name: "Courses – MVR AI & Robotics Academy",
-          url: "https://mmkaisolutions.com/courses",
+          url: "https://mvrairoboticsacademy.com/courses",
         }}
       />
       <Navbar />

@@ -1,8 +1,12 @@
 {
   "rewrites": [
     {
+      "source": "/:page(courses|founder|projects|get-started|admission|internship|prototype-internship|graduate-internship|contact|insights)",
+      "destination": "/prerendered/:page.html"
+    },
+    {
       "source": "/(.*)",
-      "destination": "/index.html"
+      "destination": "/200.html"
     }
   ]
 }

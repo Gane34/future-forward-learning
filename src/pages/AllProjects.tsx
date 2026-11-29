@@ -22,12 +22,12 @@ const AllProjects = () => {
         "@type": "CollectionPage",
         "name": "Student AI & Robotics Projects – MVR AI Robotics Academy",
         "description": "AI, Robotics, and Coding projects built by school children aged 9–13 at MVR AI & Robotics Academy, Khammam, Telangana.",
-        "url": "https://mmkaisolutions.com/projects",
+        "url": "https://mvrairoboticsacademy.com/projects",
         "breadcrumb": {
           "@type": "BreadcrumbList",
           "itemListElement": [
-            { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://mmkaisolutions.com/" },
-            { "@type": "ListItem", "position": 2, "name": "Student Projects", "item": "https://mmkaisolutions.com/projects" }
+            { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://mvrairoboticsacademy.com/" },
+            { "@type": "ListItem", "position": 2, "name": "Student Projects", "item": "https://mvrairoboticsacademy.com/projects" }
           ]
         }
     };
@@ -38,8 +38,8 @@ const AllProjects = () => {
                 title="Student AI & Robotics Projects | MVR AI & Robotics Academy | Khammam"
                 description="See real AI, Robotics, and Coding projects built by school children aged 9–13 at MVR AI Robotics Academy, Khammam, Telangana — inspired by Dr. Murali Krishna (PhD)."
                 keywords="student AI projects Khammam, kids robotics projects Telangana, children coding showcase India, MVR AI & Robotics Academy student work, line follower robot school, automated rover project, STEM projects children Andhra Pradesh, MMK AI Solutions"
-                ogUrl="https://mmkaisolutions.com/projects"
-                canonicalUrl="https://mmkaisolutions.com/projects"
+                ogUrl="https://mvrairoboticsacademy.com/projects"
+                canonicalUrl="https://mvrairoboticsacademy.com/projects"
                 structuredData={structuredData}
             />
             <div className="container mx-auto px-6 py-12">

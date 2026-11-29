@@ -188,8 +188,8 @@ const PrototypeInternshipProgram = () => {
         title="Prototype Internship Program | MMK AI Solutions"
         description="Join the free Prototype Internship Program by MMK AI Solutions. Build real AI, Robotics, Embedded Systems and Pharma-Tech prototypes under expert mentorship."
         keywords="prototype internship program, free internship, AI internship, robotics internship, pharma-tech internship, MMK AI Solutions"
-        ogUrl="https://mmkaisolutions.com/prototype-internship"
-        canonicalUrl="https://mmkaisolutions.com/prototype-internship"
+        ogUrl="https://mvrairoboticsacademy.com/prototype-internship"
+        canonicalUrl="https://mvrairoboticsacademy.com/prototype-internship"
         structuredData={{
           "@context": "https://schema.org",
           "@type": "Course",
@@ -197,7 +197,7 @@ const PrototypeInternshipProgram = () => {
           description: "A free mentorship-driven internship program focused on building real-world prototypes in AI, robotics, embedded systems, and pharma-tech.",
           provider: { "@type": "Organization", name: "MMK AI Solutions", url: "https://mmkaisolutions.com" },
           instructor: { "@type": "Person", name: "Dr. M. Murali Krishna", honorificSuffix: "PhD" },
-          url: "https://mmkaisolutions.com/prototype-internship",
+          url: "https://mvrairoboticsacademy.com/prototype-internship",
           isAccessibleForFree: true,
         }}
       />

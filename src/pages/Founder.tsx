@@ -162,10 +162,10 @@ const founderStructuredData = {
     "worksFor": {
         "@type": "Organization",
         "name": "MMK AI Solutions / MVR AI Robotics Academy",
-        "url": "https://mmkaisolutions.com"
+        "url": "https://mvrairoboticsacademy.com"
     },
     "description": "PhD researcher and educator who founded MVR AI & Robotics Academy to bring AI, Robotics, and Coding education to school children in rural India.",
-    "url": "https://mmkaisolutions.com/founder",
+    "url": "https://mvrairoboticsacademy.com/founder",
     "knowsAbout": ["Artificial Intelligence", "Robotics", "Healthcare Diagnostics", "STEM Education", "Rural Education"]
 };
 
@@ -176,8 +176,8 @@ const Founder = () => {
                 title="Our Founder |  Dr. Muggu Murali Krishna – MVR AI & Robotics Academy"
                 description="Meet Dr. Muggu Murali Krishna (MMK), founder of MVR AI & Robotics Academy & MMK AI Solutions — a PhD researcher bringing AI, Robotics, and Coding education to school children across rural India."
                 keywords="Muggu Murali Krishna, Dr Murali Krishna, MMK, MVR AI & Robotics Academy founder, AI education India, robotics education founder"
-                ogUrl="https://mmkaisolutions.com/founder"
-                canonicalUrl="https://mmkaisolutions.com/founder"
+                ogUrl="https://mvrairoboticsacademy.com/founder"
+                canonicalUrl="https://mvrairoboticsacademy.com/founder"
                 structuredData={founderStructuredData}
             />
             <Navbar />

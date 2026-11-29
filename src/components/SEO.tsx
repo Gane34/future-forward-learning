@@ -20,7 +20,7 @@ const SEO = ({
     keywords = "AI education Hyderabad, robotics for kids Hyderabad, coding classes Hyderabad, AI academy Hyderabad, robotics classes children Hyderabad, STEM education Hyderabad, AI courses kids Telangana, coding for children, project-based learning, artificial intelligence robotics",
     ogImage = "/og-image.jpg",
     ogImageAlt = "MVR AI & Robotics Academy – AI & Robotics Education for Children",
-    ogUrl = "https://mmkaisolutions.com",
+    ogUrl = "https://mvrairoboticsacademy.com",
     ogType = "website",
     twitterCard = "summary_large_image",
     canonicalUrl,
@@ -28,7 +28,7 @@ const SEO = ({
     noIndex = false,
 }: SEOProps) => {
     const fullTitle = title.includes('MVR AI & Robotics Academy') ? title : `${title} — MVR AI & Robotics Academy`;
-    const fullOgImage = ogImage.startsWith('http') ? ogImage : `https://mmkaisolutions.com${ogImage}`;
+    const fullOgImage = ogImage.startsWith('http') ? ogImage : `https://mvrairoboticsacademy.com${ogImage}`;
 
     return (
         <Helmet>

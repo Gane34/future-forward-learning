@@ -292,22 +292,22 @@ const InternshipForm = () => {
         title="Junior AI Innovator Internship for School Students | MVR AI & Robotics Academy Khammam"
         description="Apply for the Junior AI Innovator Internship at MVR AI Robotics Academy, Khammam, Telangana. School students aged 9–13 get hands-on training in AI, Robotics, and Coding under Dr. Murali Krishna (PhD). Free evaluation form — register now!"
         keywords="AI internship school students India, junior AI innovator internship Khammam, robotics internship Telangana, coding internship children Andhra Pradesh, MVR AI & Robotics Academy internship apply, MMK AI Solutions internship program, Dr Murali Krishna AI internship, AI training kids Khammam, school AI program Telangana, free AI internship India"
-        ogUrl="https://mmkaisolutions.com/internship"
-        canonicalUrl="https://mmkaisolutions.com/internship"
+        ogUrl="https://mvrairoboticsacademy.com/internship"
+        canonicalUrl="https://mvrairoboticsacademy.com/internship"
         ogImageAlt="Junior AI Innovator Internship – MVR AI Robotics Academy, Khammam"
         structuredData={{
           "@context": "https://schema.org",
           "@graph": [
             {
               "@type": "Course",
-              "@id": "https://mmkaisolutions.com/internship#course",
+              "@id": "https://mvrairoboticsacademy.com/internship#course",
               "name": "Junior AI Innovator Internship",
               "description": "A hands-on AI, Robotics, and Coding internship for school students aged 9–13, mentored by Dr. Murali Krishna (PhD) at MVR AI Robotics Academy, Khammam, Telangana.",
-              "url": "https://mmkaisolutions.com/internship",
+              "url": "https://mvrairoboticsacademy.com/internship",
               "provider": {
                 "@type": "Organization",
                 "name": "MVR AI Robotics Academy – MMK AI Solutions",
-                "url": "https://mmkaisolutions.com",
+                "url": "https://mvrairoboticsacademy.com",
                 "telephone": "+91-9502952770",
                 "email": "muggu@mmkaisolutions.com"
               },
@@ -359,8 +359,8 @@ const InternshipForm = () => {
             {
               "@type": "BreadcrumbList",
               "itemListElement": [
-                { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://mmkaisolutions.com/" },
-                { "@type": "ListItem", "position": 2, "name": "Internship", "item": "https://mmkaisolutions.com/internship" }
+                { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://mvrairoboticsacademy.com/" },
+                { "@type": "ListItem", "position": 2, "name": "Internship", "item": "https://mvrairoboticsacademy.com/internship" }
               ]
             }
           ]

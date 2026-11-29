@@ -20,13 +20,13 @@ const Index = () => {
     "@graph": [
       {
         "@type": "EducationalOrganization",
-        "@id": "https://mmkaisolutions.com/#organization",
+        "@id": "https://mvrairoboticsacademy.com/#organization",
         "name": "MVR AI Robotics Academy",
         "alternateName": ["MMK AI Solutions", "MVR AI & Robotics Academy"],
         "description": "Future-ready AI, robotics, and coding education for school children aged 8–16 in Hyderabad, Narsaraopet, Khammam, Telangana, India.",
-        "url": "https://mmkaisolutions.com",
-        "logo": "https://mmkaisolutions.com/favicon.png",
-        "image": "https://mmkaisolutions.com/og-image.jpg",
+        "url": "https://mvrairoboticsacademy.com",
+        "logo": "https://mvrairoboticsacademy.com/favicon.png",
+        "image": "https://mvrairoboticsacademy.com/og-image.jpg",
         "telephone": "+91-9502952770",
         "email": "muggu@mmkaisolutions.com",
         "founder": {
@@ -78,7 +78,7 @@ const Index = () => {
             }
           ]
         },
-        "sameAs": ["https://mmkaisolutions.com"]
+        "sameAs": ["https://mvrairoboticsacademy.com"]
       },
       {
         "@type": "FAQPage",
@@ -111,17 +111,17 @@ const Index = () => {
           {
             "@type": "Question",
             "name": "How can I enroll my child at MVR AI & Robotics Academy?",
-            "acceptedAnswer": { "@type": "Answer", "text": "Visit mmkaisolutions.com/get-started to fill the enrollment form, or call us at +91 9502952770 or email muggu@mmkaisolutions.com." }
+            "acceptedAnswer": { "@type": "Answer", "text": "visit mvrairoboticsacademy.com/get-started to fill the enrollment form, or call us at +91 9502952770 or email muggu@mmkaisolutions.com." }
           }
         ]
       },
       {
         "@type": "WebSite",
-        "@id": "https://mmkaisolutions.com/#website",
-        "url": "https://mmkaisolutions.com",
+        "@id": "https://mvrairoboticsacademy.com/#website",
+        "url": "https://mvrairoboticsacademy.com",
         "name": "MVR AI Robotics Academy – MMK AI Solutions",
         "description": "AI, Robotics and Coding education for school children in Khammam, Telangana.",
-        "publisher": { "@id": "https://mmkaisolutions.com/#organization" }
+        "publisher": { "@id": "https://mvrairoboticsacademy.com/#organization" }
       }
     ]
   };
@@ -132,8 +132,8 @@ const Index = () => {
         title="MVR AI & Robotics Academy — AI, Robotics & Coding for Children | Hyderabad, Telangana"
         description="MVR AI Robotics Academy offers AI, Robotics, and Coding programs for school children aged 8–16 in Hyderabad, Narsaraopet & Telangana. Hands-on learning led by Dr. Murali Krishna (PhD). Book a Free Demo!"
         keywords="AI academy Hyderabad, robotics classes kids Hyderabad, coding classes children Hyderabad, AI robotics academy Hyderabad, STEM education Hyderabad, AI courses Narsaraopet, robotics kids Telangana, MVR AI Robotics Academy, MMK AI Solutions, Dr Murali Krishna, AI coding classes near me Hyderabad, kids robotics Hyderabad"
-        ogUrl="https://mmkaisolutions.com/"
-        canonicalUrl="https://mmkaisolutions.com/"
+        ogUrl="https://mvrairoboticsacademy.com/"
+        canonicalUrl="https://mvrairoboticsacademy.com/"
         structuredData={structuredData}
       />
       <ScrollingTicker />

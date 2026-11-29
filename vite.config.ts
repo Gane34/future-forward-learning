@@ -13,6 +13,11 @@ export default defineConfig(({ mode }) => ({
       overlay: false,
     },
   },
+  // The prerender bundle (src/entry-server.tsx) includes its dependencies so
+  // CommonJS packages like react-helmet-async load cleanly in Node.
+  ssr: {
+    noExternal: true,
+  },
   plugins: [react(), mode === "development" && componentTagger()].filter(Boolean),
   resolve: {
     alias: {
