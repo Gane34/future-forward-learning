@@ -74,6 +74,17 @@ const Hero = () => {
               </a>
             </motion.div>
 
+            {/* New practice platform */}
+            <motion.a
+              initial={{ opacity: 0, y: 16 }} animate={{ opacity: 1, y: 0 }} transition={{ duration: 0.8, delay: 0.5 }}
+              href="https://learn.mvrairoboticsacademy.com"
+              className="inline-flex flex-wrap items-center gap-2 self-start rounded-2xl border border-amber-400/40 bg-amber-400/10 px-4 py-3 text-sm text-amber-100 hover:bg-amber-400/20 transition-colors"
+            >
+              <span className="text-[10px] font-black uppercase tracking-widest bg-amber-400 text-[#0B1F4B] px-2 py-0.5 rounded-full">New</span>
+              <span><strong className="text-white">Start free practice</strong> — 15 minutes a day for Classes IV–X</span>
+              <ArrowRight className="w-4 h-4" />
+            </motion.a>
+
             {/* Badges */}
             <motion.div initial={{ opacity: 0, y: 16 }} animate={{ opacity: 1, y: 0 }} transition={{ duration: 0.8, delay: 0.55 }}
               className="flex flex-wrap gap-2">

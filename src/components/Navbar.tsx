@@ -13,6 +13,9 @@ const navItems = [
   { label: "Contact", href: "/contact" },
 ];
 
+// Daily practice platform (separate Next.js site on the learn subdomain).
+const PRACTICE_URL = "https://learn.mvrairoboticsacademy.com";
+
 const Navbar = () => {
   const [scrolled, setScrolled] = useState(false);
   const [mobileOpen, setMobileOpen] = useState(false);
@@ -88,7 +91,7 @@ const Navbar = () => {
                 key={item.href}
                 href={item.href}
                 onClick={(e) => handleNavigation(e, item.href)}
-                className="relative px-4 py-2 text-sm font-medium text-white/60 hover:text-white transition-colors duration-200 group cursor-pointer rounded-lg hover:bg-white/[0.05]"
+                className="relative px-2.5 xl:px-4 py-2 text-sm font-medium whitespace-nowrap text-white/60 hover:text-white transition-colors duration-200 group cursor-pointer rounded-lg hover:bg-white/[0.05]"
               >
                 {item.label}
                 <span className="absolute bottom-1 left-1/2 -translate-x-1/2 w-0 h-px bg-primary group-hover:w-4 transition-all duration-300" />
@@ -97,7 +100,13 @@ const Navbar = () => {
           </div>
 
           {/* Desktop CTAs */}
-          <div className="hidden lg:flex items-center gap-3">
+          <div className="hidden lg:flex items-center gap-2 xl:gap-3">
+            <a
+              href={PRACTICE_URL}
+              className="hidden xl:inline-block px-4 py-2 text-sm font-semibold text-[#0B1F4B] bg-amber-400 hover:bg-amber-300 rounded-xl transition-all duration-200"
+            >
+              Free Practice
+            </a>
             <a
               href="/internship"
               onClick={(e) => handleNavigation(e, "/internship")}
@@ -166,6 +175,12 @@ const Navbar = () => {
                 </motion.a>
               ))}
               <div className="flex flex-col gap-2 mt-4 pt-4 border-t border-white/[0.06]">
+                <a
+                  href={PRACTICE_URL}
+                  className="px-5 py-3 text-sm font-semibold text-center text-[#0B1F4B] bg-amber-400 rounded-xl transition-all"
+                >
+                  Free Practice — Classes IV–X
+                </a>
                 <a
                   href="/internship"
                   onClick={(e) => handleNavigation(e, "/internship")}
